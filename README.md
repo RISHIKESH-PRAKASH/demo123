@@ -1,197 +1,99 @@
-Here is a professional GitHub **README.md** for your **Aqua Nova – Smart Water Management System** project.
+<div align="center">
+  <img src="https://img.shields.io/badge/SECURITY-S.H.I.E.L.D-00F0FF?style=for-the-badge&logo=shield&logoColor=white" alt="S.H.I.E.L.D">
+  <h1>S.H.I.E.L.D Sentinel</h1>
+  <p><b>Advanced Multi-Tenant Cybersecurity SOC & ML Threat Detection Engine</b></p>
+</div>
 
-\# 💧 Aqua Nova – Smart Water Management System\
-\
-Aqua Nova is a smart water monitoring system designed to detect water leakage and monitor water quality using IoT sensors. The system helps users identify potential water-related problems and enables administrators to monitor sensor readings and receive alerts through a web-based dashboard.\
-\
-\## 🚀 Project Overview\
-\
-Aqua Nova aims to improve water resource management through real-time monitoring, automated alerts, and a user-friendly interface.\
-\
-The system focuses on:\
-\- Water leakage detection.\
-\- pH level monitoring.\
-\- Real-time sensor data visualization.\
-\- Automated alerts for abnormal conditions.\
-\- Admin dashboard for monitoring sensor activities.\
-\
-\## ✨ Key Features\
-\
-\- \*\*Leak Detection:\*\* Identifies possible water leakage using sensor readings.\
-\- \*\*pH Monitoring:\*\* Monitors water pH levels and identifies unsafe readings.\
-\- \*\*Real-Time Monitoring:\*\* Updates sensor readings automatically.\
-\- \*\*Alert System:\*\* Notifies administrators about leakage and water quality issues.\
-\- \*\*Admin Dashboard:\*\* Provides an overview of sensor activities and alerts.\
-\- \*\*Authentication:\*\* Secure login using JWT authentication.\
-\
-\## 🛠️ Technologies Used\
-\
-\### Frontend\
-\- React.js\
-\- Tailwind CSS\
-\- JavaScript\
-\- Axios\
-\
-\### Backend\
-\- Python\
-\- Django\
-\- Django REST Framework\
-\- REST APIs\
-\
-\### Database\
-\- Relational Database\
-\
-\### Authentication\
-\- JSON Web Token (JWT)\
-\
-\## 📂 Project Structure\
-\
-\`\`\`text\
-AQUA-NOVA/\
-│\
-├── backend/\
-│   ├── manage.py\
-│   ├── requirements.txt\
-│   ├── config/\
-│   └── apps/\
-│\
-├── frontend/\
-│   ├── src/\
-│   ├── public/\
-│   ├── package.json\
-│   └── vite.config.js\
-│\
-└── README.md\
-\`\`\`\
-\
-\*Note: Update the folder structure according to your actual project.\*\
-\
-\## ⚙️ Installation and Setup\
-\
-\### 1. Clone the Repository\
-\
-\`\`\`bash\
-git clone YOUR_GITHUB_REPOSITORY_URL\
-\`\`\`\
-\
-\`\`\`bash\
-cd AQUA-NOVA\
-\`\`\`\
-\
-\### 2. Backend Setup\
-\
-Navigate to the backend folder:\
-\
-\`\`\`bash\
-cd backend\
-\`\`\`\
-\
-Create a virtual environment:\
-\
-\`\`\`bash\
-python -m venv venv2\
-\`\`\`\
-\
-Activate the environment (Windows):\
-\
-\`\`\`bash\
-venv2\Scripts\activate\
-\`\`\`\
-\
-Install dependencies:\
-\
-\`\`\`bash\
-pip install -r requirements.txt\
-\`\`\`\
-\
-Run database migrations:\
-\
-\`\`\`bash\
-python manage.py migrate\
-\`\`\`\
-\
-Start the Django server:\
-\
-\`\`\`bash\
-python manage.py runserver\
-\`\`\`\
-\
-Backend URL:\
-\
-\`http\://127.0.0.1:8000/\`\
-\
-\### 3. Frontend Setup\
-\
-Open another terminal:\
-\
-\`\`\`bash\
-cd frontend\
-\`\`\`\
-\
-Install dependencies:\
-\
-\`\`\`bash\
-npm install\
-\`\`\`\
-\
-Start the development server:\
-\
-\`\`\`bash\
-npm run dev\
-\`\`\`\
-\
-Frontend URL:\
-\
-\`http\://localhost:5173/\`\
-\
-\## 🔄 System Workflow\
-\
-1\. Sensors collect water-related readings.\
-2\. Sensor data is sent to the backend through APIs.\
-3\. Django processes and stores the readings.\
-4\. The frontend retrieves updated sensor information.\
-5\. The dashboard displays the readings.\
-6\. Alerts are generated when abnormal conditions are detected.\
-\
-\## 📸 Screenshots\
-\
-Add your project screenshots here.\
-\
-\- Home Dashboard\
-\- Sensor Monitoring\
-\- Leakage Detection\
-\- pH Monitoring\
-\- Admin Alerts\
-\
-\## 👨‍💻 Team Members\
-\
-\| Name | Role |\
-\|---|---|\
-\| Rishikesh Prakash | Project Lead & Full Stack Developer |\
-\| Padhma Shree | Team Member |\
-\| Sridhar | Team Member |\
-\| Jagavarshan | Team Member |\
-\| Jeeva SS | Team Member |\
-\
-\## 🎯 Future Enhancements\
-\
-\- Advanced water quality analysis.\
-\- Mobile application integration.\
-\- Historical sensor data analytics.\
-\- Improved notification system.\
-\
-\## 📌 Project Status\
-\
-\*\*Development / Academic Project\*\*\
-\
-Developed as part of an academic project at Rathinam College of Arts and Science.\
-\
-\---\
-\
-⭐ If you find this project interesting, consider giving this repository a star!\
-\
-\*\*Developed by Team Aqua Nova 💧\*\*\
+---
 
-**GitHub tip:** Save this content as `README.md` in your main project folder. GitHub will automatically display it on your repository homepage.
+## 📌 Project Overview
+**S.H.I.E.L.D** is a complete, production-ready cybersecurity sentinel built for the ultimate hackathon demonstration. It ingests raw network telemetry, extracts behavioral features using a 60-second temporal sliding window, and routes the data through a dual-layer Machine Learning pipeline (Isolation Forest + Random Forest) to instantly detect, classify, explain, and score zero-day and known threats.
 
-Reload response
+It features a fully authenticated, multi-tenant **Security Operations Center (SOC) Command Dashboard** built in Streamlit, complete with Role-Based Access Control (RBAC), tenant data isolation, and live telemetry ingestion.
+
+---
+
+## 🚀 Key Features
+
+* **Dual-Layer Machine Learning Pipeline:** Combines Unsupervised Anomaly Detection (Isolation Forest) for zero-day threats with Supervised Threat Classification (Random Forest) for precise attack signatures.
+* **Deterministic Risk Scoring:** Aggregates anomaly probabilities, confidence intervals, and heuristic rule penalties into a concrete `0-100` Risk Score.
+* **Explainable AI (XAI):** Generates concrete, human-readable evidence strings (e.g., `failed_logins=55`) alongside the ML output to eliminate "black-box" decision-making.
+* **Autonomous Guardrails:** Executes with strict policy enforcement; if an event exceeds a configurable `--max-risk` threshold, S.H.I.E.L.D immediately exits with a violation code (Exit Code 1) to act as a kill switch for upstream SOAR platforms.
+* **Multi-Tenant SOC Dashboard:** A visually stunning, dark-mode Streamlit dashboard requiring authentication.
+* **Complete RBAC:** Secure password hashing (bcrypt), login/logout routing, and separation of duties between `Admin` and `Analyst` roles.
+* **Tenant Isolation:** A company's SOC strictly isolates its alerts. Company A cannot access Company B's threat data.
+
+---
+
+## 🏗️ Architecture
+
+1. **Ingestion Layer:** Pydantic validated JSONL/CSV stream parsing.
+2. **Feature Engineering:** Sliding temporal window engine caching IPs and tracking frequencies.
+3. **Detection Layer:** `AnomalyDetector` & `ThreatClassifier`.
+4. **Enforcement Layer:** `compute_risk_score` + CLI runtime exit codes.
+5. **Data Persistence:** SQLAlchemy/SQLite `alerts`, `users`, and `companies` tables.
+6. **Presentation Layer:** Authenticated Streamlit Web Interface.
+
+---
+
+## 🛠️ Installation & Setup
+
+1. **Clone & Virtual Environment:**
+   ```bash
+   python -m venv venv
+   # Windows
+   venv\Scripts\activate
+   # Unix/MacOS
+   source venv/bin/activate
+   ```
+
+2. **Install Dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Generate Synthetic Data & Train Models:**
+   *Generate the datasets and train the ML models before launching the app.*
+   ```bash
+   python -m shield.data.synthetic
+   python -m shield.models.anomaly
+   python -m shield.models.classifier
+   ```
+
+---
+
+## 🖥️ Running the Platform
+
+### 1. Launch the SOC Command Center (UI)
+```bash
+streamlit run shield/dashboard/app.py --server.port 8501
+```
+* **Step 1:** Open `http://localhost:8501` in your browser.
+* **Step 2:** Click the **Register Company** tab to create your organization and Admin account.
+* **Step 3:** Log in with your new Admin credentials.
+* **Step 4:** Navigate to **Telemetry Ingestion** to upload telemetry files (e.g., `data/normal.jsonl`) or view the Dashboard.
+
+### 2. Headless CLI Ingestion (Automated Mode)
+Run the pipeline directly from the terminal. Alerts will automatically appear in the dashboard of the logged-in company.
+```bash
+python -m shield.api.cli run --input data/bruteforce.jsonl
+```
+
+### 3. Policy Enforcement (Guardrails)
+Simulate a severe data exfiltration attack that triggers the `--max-risk 50` kill switch:
+```bash
+python -m shield.api.cli run --input data/exfiltration.jsonl --max-risk 50
+```
+
+---
+
+## 🧪 Testing
+
+The repository maintains rigorous quality control with a comprehensive `pytest` suite ensuring 100% reliability of the ingestion, parsing, authentication, RBAC, and ML scoring mechanisms.
+
+```bash
+pytest
+```
+
+---
+*Built for the ultimate hackathon showcase.*
